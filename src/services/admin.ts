@@ -310,6 +310,29 @@ export const adminApi = {
     return data as BulkEmailResult;
   },
 
+  sendCertificate: async (payload: {
+    recipientEmail: string;
+    recipientName: string;
+    subject: string;
+    message: string;
+    pdfBase64: string;
+    filename: string;
+  }) => {
+    const { data, error } = await supabase.functions.invoke('send-certificate', {
+      body: payload,
+    });
+    if (error) {
+      // Surface the function's own error message instead of a generic "non-2xx" one.
+      const context = (error as { context?: Response }).context;
+      if (context && typeof context.json === 'function') {
+        const body = await context.json().catch(() => null);
+        if (body?.error) throw new Error(body.error);
+      }
+      throw error;
+    }
+    return data;
+  },
+
   getSpouseRegistrations: async () => {
     const { data, error } = await supabase
       .from('registrations')
