@@ -13,7 +13,8 @@ import {
   Heart,
   ShieldCheck,
   Send,
-  KeyRound
+  KeyRound,
+  Award
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { authApi } from '@/services/admin';
@@ -45,6 +46,7 @@ const AdminLayout = () => {
     { name: 'Scanner', href: '/admin/scanner', icon: QrCode },
     { name: 'Scanner Access', href: '/admin/scanner-access', icon: KeyRound },
     { name: 'Payment Audit', href: '/admin/payment-audit', icon: ShieldCheck },
+    { name: 'CME Certificates', href: '/admin/certificates', icon: Award },
     { name: 'Settings', href: '/admin/settings', icon: SettingsIcon },
   ];
   const navigation = adminUser.role === 'scanner'

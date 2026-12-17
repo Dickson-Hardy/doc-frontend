@@ -23,6 +23,7 @@ import Settings from "./pages/admin/Settings";
 import PaymentAudit from "./pages/admin/PaymentAudit";
 import ScannerLogin from "./pages/scanner/ScannerLogin";
 import ScannerPortal from "./pages/scanner/ScannerPortal";
+import Certificates from "./pages/admin/Certificates";
 
 const queryClient = new QueryClient();
 
@@ -59,6 +60,7 @@ const App = () => (
             <Route path="scanner" element={<Scanner />} />
             <Route path="scanner-access" element={<ScannerAccess />} />
             <Route path="payment-audit" element={<PaymentAudit />} />
+            <Route path="certificates" element={<Certificates />} />
             <Route path="settings" element={<Settings />} />
           </Route>
 
