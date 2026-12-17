@@ -19,6 +19,7 @@ import EmailLogs from "./pages/admin/EmailLogs";
 import Scanner from "./pages/admin/Scanner";
 import Settings from "./pages/admin/Settings";
 import PaymentAudit from "./pages/admin/PaymentAudit";
+import Certificates from "./pages/admin/Certificates";
 
 const queryClient = new QueryClient();
 
@@ -49,6 +50,7 @@ const App = () => (
             <Route path="email-logs" element={<EmailLogs />} />
             <Route path="scanner" element={<Scanner />} />
             <Route path="payment-audit" element={<PaymentAudit />} />
+            <Route path="certificates" element={<Certificates />} />
             <Route path="settings" element={<Settings />} />
           </Route>
 

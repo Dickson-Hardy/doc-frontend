@@ -11,7 +11,8 @@ import {
   Settings as SettingsIcon,
   ClipboardList,
   Heart,
-  ShieldCheck
+  ShieldCheck,
+  Award
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { authApi } from '@/services/admin';
@@ -36,6 +37,7 @@ const AdminLayout = () => {
     { name: 'Email Logs', href: '/admin/email-logs', icon: Mail },
     { name: 'Scanner', href: '/admin/scanner', icon: QrCode },
     { name: 'Payment Audit', href: '/admin/payment-audit', icon: ShieldCheck },
+    { name: 'CME Certificates', href: '/admin/certificates', icon: Award },
     { name: 'Settings', href: '/admin/settings', icon: SettingsIcon },
   ];
 
